@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1200px;height:630px;overflow:hidden}
+  body{
+    font-family:"Segoe UI",Arial,Helvetica,sans-serif;
+    background:#EAF6EF;color:#12261F;
+    position:relative;display:flex;align-items:center;justify-content:space-between;
+    padding:80px 88px;gap:60px;
+  }
+  .glow{position:absolute;width:620px;height:620px;border-radius:50%;filter:blur(10px)}
+  .glow.a{background:radial-gradient(circle,rgba(30,122,78,.18),transparent 68%);top:-220px;right:-120px}
+  .glow.b{background:radial-gradient(circle,rgba(30,122,78,.10),transparent 68%);bottom:-260px;left:-160px}
+  .left{position:relative;z-index:2;max-width:720px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:20px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#1E7A4E;margin-bottom:22px}
+  .dot{width:11px;height:11px;border-radius:50%;background:#1E7A4E;box-shadow:0 0 0 5px rgba(30,122,78,.15)}
+  h1{font-size:70px;line-height:1.02;letter-spacing:-1.5px;color:#0E5C3B;margin-bottom:20px}
+  .role{font-size:28px;line-height:1.35;color:#3F5A50;max-width:640px}
+  .tags{display:flex;gap:12px;margin-top:34px}
+  .tag{font-size:20px;font-weight:600;color:#1E7A4E;background:#fff;border:1.5px solid #CDE8DA;border-radius:999px;padding:9px 20px}
+  .mono{position:relative;z-index:2;flex:0 0 auto}
+  .circle{width:300px;height:300px;border-radius:50%;background:#fff;border:2px solid #CDE8DA;display:flex;align-items:center;justify-content:center;box-shadow:0 24px 60px -24px rgba(16,35,31,.35)}
+  .circle span{font-size:120px;font-weight:800;letter-spacing:-2px;color:#1E7A4E}
+  .pulse{position:absolute;left:0;bottom:0;width:100%;height:120px;z-index:1}
+</style>
+</head>
+<body>
+  <div class="glow a"></div>
+  <div class="glow b"></div>
+  <div class="left">
+    <div class="eyebrow"><span class="dot"></span>Health software · Tanzania</div>
+    <h1>Sylivester Severin Yakobo</h1>
+    <div class="role">Health Information Science student, software developer &amp; researcher at the University of Dodoma.</div>
+    <div class="tags">
+      <span class="tag">FHIR R4</span>
+      <span class="tag">Bilingual health tech</span>
+      <span class="tag">Offline-first</span>
+    </div>
+  </div>
+  <div class="mono">
+    <div class="circle"><span>SY</span></div>
+  </div>
+  <svg class="pulse" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 70 H420 l16 -10 l16 10 H560 l12 16 l18 -70 l18 96 l14 -42 H820 l20 -16 l20 16 H1200" fill="none" stroke="#12A06A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  </svg>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sylivester Severin Yakobo — Curriculum Vitae</title>
+<meta name="description" content="Curriculum Vitae of Sylivester Severin Yakobo, Health Information Science student, software developer and researcher at the University of Dodoma.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://sylivester-portifolio.vercel.app/cv">
+<meta property="og:title" content="Sylivester Severin Yakobo — Curriculum Vitae">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://sylivester-portifolio.vercel.app/cv">
+<style>
+  :root{
+    --ink:#13251f;
+    --muted:#4f655d;
+    --green:#1e7a4e;
+    --line:#d3e6db;
+    --soft:#f1f8f4;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#e9efec}
+  body{font:14px/1.5 "Segoe UI",Arial,Helvetica,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{width:210mm;min-height:297mm;margin:24px auto;background:#fff;padding:18mm 16mm;box-shadow:0 6px 28px rgba(0,0,0,.12)}
+  header.cv{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;border-bottom:3px solid var(--green);padding-bottom:14px;margin-bottom:20px}
+  h1{font-size:26px;line-height:1.1;margin:0 0 4px;letter-spacing:.2px;color:var(--green)}
+  .role{font-size:13px;font-weight:600;color:var(--ink);letter-spacing:.3px;text-transform:uppercase}
+  .contact{text-align:right;font-size:12px;color:var(--muted);line-height:1.7;white-space:nowrap}
+  .contact a{color:var(--muted);text-decoration:none}
+  section{margin-top:18px}
+  h2{font-size:12.5px;text-transform:uppercase;letter-spacing:1.4px;color:var(--green);margin:0 0 10px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+  p{margin:0 0 8px}
+  .summary{color:var(--muted)}
+  .row{display:flex;justify-content:space-between;gap:12px;margin-bottom:4px}
+  .row strong{font-size:14px}
+  .when{color:var(--muted);font-size:12px;white-space:nowrap}
+  .sub{color:var(--muted);font-size:12.5px;margin:0 0 8px}
+  ul{margin:4px 0 0;padding-left:18px}
+  li{margin:0 0 5px}
+  .skills{display:grid;grid-template-columns:150px 1fr;gap:6px 14px;font-size:13px}
+  .skills dt{font-weight:600;color:var(--ink)}
+  .skills dd{margin:0;color:var(--muted)}
+  .projects{display:grid;gap:8px}
+  .proj .name{font-weight:700}
+  .proj .desc{color:var(--muted);font-size:13px}
+  .chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+  .chip{font-size:11px;color:var(--green);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+  footer.cv{margin-top:22px;padding-top:8px;border-top:1px solid var(--line);font-size:10.5px;color:var(--muted);text-align:center}
+  @media print{
+    html,body{background:#fff}
+    .page{width:auto;min-height:auto;margin:0;padding:14mm 14mm;box-shadow:none}
+    @page{size:A4;margin:0}
+    section{break-inside:avoid}
+    .proj{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="cv">
+    <div>
+      <h1>Sylivester Severin Yakobo</h1>
+      <div class="role">Health Information Science · Software Developer · Researcher</div>
+    </div>
+    <div class="contact">
+      Dodoma, Tanzania<br>
+      <a href="mailto:sylivesteryakobo@gmail.com">sylivesteryakobo@gmail.com</a><br>
+      +255 617 092 739<br>
+      <a href="https://github.com/sylivesteryakobo-cmyk">github.com/sylivesteryakobo-cmyk</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p class="summary">Health Information Science student, software developer and researcher at the University of Dodoma. I build bilingual (Swahili and English) digital health platforms, with a focus on health data interoperability, offline-capable systems and accessible patient tools for Tanzania. Currently founding idleTech Software, a software startup.</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="row">
+      <strong>University of Dodoma — Health Information Science</strong>
+      <span class="when">Present</span>
+    </div>
+    <p class="sub">School of Nursing and Public Health. Coursework and applied projects in health informatics, health data standards and software development.</p>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <dl class="skills">
+      <dt>Web</dt><dd>HTML, CSS, JavaScript, React, Next.js</dd>
+      <dt>Servers</dt><dd>Node.js, Express, Java, JWT</dd>
+      <dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, Supabase, SQLite</dd>
+      <dt>Mobile</dt><dd>Flutter</dd>
+      <dt>Health data</dt><dd>FHIR R4, ICD, LOINC</dd>
+      <dt>Payments</dt><dd>AzamPay gateway</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Selected Projects</h2>
+    <div class="projects">
+      <div class="proj">
+        <div class="name">NiSalama — Bilingual Mental Health Platform</div>
+        <div class="desc">Progressive web app with a 24/7 AI assistant, an AR face scan and a WebXR VR module. Academic work submitted to USCHe 2026.</div>
+      </div>
+      <div class="proj">
+        <div class="name">MOFATE OneHealth — Referral &amp; CPD Platform</div>
+        <div class="desc">Coordinates referrals between health facilities and offers continuing professional development for health workers, with offline support.</div>
+      </div>
+      <div class="proj">
+        <div class="name">VitaMedics — Nutrition &amp; Wellness App</div>
+        <div class="desc">Nutrition app featuring Tanzanian staple foods, local storage and a rule-based nutrition assistant.</div>
+      </div>
+      <div class="proj">
+        <div class="name">MOFATE Event &amp; Innovation Hub</div>
+        <div class="desc">Web app for event planning, vendor management and innovation competitions, with role-based dashboards and multi-step sign-up.</div>
+      </div>
+      <div class="proj">
+        <div class="name">Muungano Beats Lab — AI Music App</div>
+        <div class="desc">Generates Swahili and English lyrics and beats in celebration of Tanzania's Union.</div>
+      </div>
+      <div class="proj">
+        <div class="name">TZ-HIE — Health Information Exchange Prototype</div>
+        <div class="desc">Prototype health information exchange for Tanzania supporting FHIR R4, ICD and LOINC.</div>
+      </div>
+    </div>
+    <div class="chips">
+      <span class="chip">Health informatics</span>
+      <span class="chip">FHIR R4</span>
+      <span class="chip">Offline-first</span>
+      <span class="chip">Bilingual UX</span>
+      <span class="chip">AI assistance</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <p><strong>Swahili</strong> — native &nbsp;·&nbsp; <strong>English</strong> — professional</p>
+  </section>
+
+  <section>
+    <h2>Interests</h2>
+    <p>Digital health, health data interoperability, accessible technology, research and startups.</p>
+  </section>
+
+  <footer class="cv">Sylivester Severin Yakobo · sylivesteryakobo@gmail.com · +255 617 092 739</footer>
+</div>
+</body>
+</html>

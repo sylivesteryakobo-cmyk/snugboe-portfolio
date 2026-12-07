@@ -20,6 +20,7 @@ const projects = [
     en: "A live web app for event planning, vendor management and innovation competitions, with role dashboards and multi-step sign-up.",
     sw: "Programu ya wavuti kwa ajili ya kupanga matukio, kusimamia wauzaji na mashindano ya ubunifu, ikiwa na dashibodi kwa kila jukumu.",
     tags: ["Web app", "Dashboards"],
+    url: "https://meih-project-scaffold.vercel.app",
   },
   { name: "Muungano Beats Lab",
     en: "An AI music app that generates Swahili and English lyrics and beats in celebration of Tanzania’s Union.",
@@ -40,7 +41,17 @@ projects.forEach(p => {
   const d = document.createElement("p"); d.dataset.en = p.en; d.dataset.sw = p.sw; d.textContent = p.en;
   const t = document.createElement("ul"); t.className = "tags";
   (p.tags || []).forEach(x => { const i = document.createElement("li"); i.textContent = x; t.append(i); });
-  li.append(h, d, t); list.append(li);
+  li.append(h, d, t);
+  if (p.url) {
+    const a = document.createElement("a");
+    a.className = "project-link";
+    a.href = p.url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.textContent = "Live demo \u2197";
+    li.append(a);
+  }
+  list.append(li);
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();

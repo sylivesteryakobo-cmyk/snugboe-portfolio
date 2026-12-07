@@ -1,0 +1,13 @@
+{
+  "name": "Sylivester Yakobo — Health Software",
+  "short_name": "Sylivester",
+  "description": "Health Information Science student, software developer and researcher building bilingual health platforms for Tanzania.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1E7A4E",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
