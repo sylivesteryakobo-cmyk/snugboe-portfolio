@@ -45,7 +45,7 @@ projects.forEach(p => {
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const titles = { en: "Sylivester Yakobo  — Health software Engineer from Tanzania", sw: "Sylivester Yakobo — Injinia Wa Programu za afya" };
+const titles = { en: "Sylivester Yakobo — Health Software Developer & Researcher in Tanzania", sw: "Sylivester Yakobo — Msanidi Programu za Afya na Mtafiti Tanzania" };
 function setLang(lang) {
   document.documentElement.lang = lang;
   document.title = titles[lang];
