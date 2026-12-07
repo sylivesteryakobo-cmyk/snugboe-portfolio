@@ -15,25 +15,7 @@
   --radius:16px;
   --display:"Bricolage Grotesque",system-ui,sans-serif;
   --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){
-  :root{
-    --bg:#0A1614;
-    --surface:#0F211D;
-    --bar:#0F211D;
-    --ink:#E8F1EE;
-    --muted:#9AB2AD;
-    --line:#1F3632;
-    --line-strong:#2C4742;
-    --green:#4BD39B;
-    --green-soft:#123128;
-    --sun:#F0B94E;
-    --pulse:#4BD39B;
-    --shadow:0 1px 2px rgba(0,0,0,.35),0 12px 32px -16px rgba(0,0,0,.7);
-    --shadow-lift:0 18px 40px -16px rgba(0,0,0,.75);
-    color-scheme:dark;
-  }
+  color-scheme:only light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
@@ -54,10 +36,10 @@ a:hover{color:var(--green)}
 .bar nav{display:flex;gap:.3rem;font-size:.95rem}
 .bar nav a{text-decoration:none;color:var(--muted);padding:.4rem .75rem;border-radius:999px;transition:color .2s,background .2s}
 .bar nav a:hover{color:var(--ink);background:var(--green-soft)}
-.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface)}
-.lang button{font:600 .8rem var(--body);letter-spacing:.02em;background:none;color:var(--muted);border:0;padding:.42rem .85rem;cursor:pointer;transition:color .2s,background .2s}
-.lang button:hover{color:var(--ink)}
-.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lang{display:inline-flex;gap:.15rem;padding:.2rem;border:1px solid var(--line);border-radius:999px;background:var(--green-soft)}
+.lang button{position:relative;font:600 .78rem var(--body);letter-spacing:.04em;background:transparent;color:var(--muted);border:0;border-radius:999px;padding:.4rem .85rem;cursor:pointer;transition:color .2s ease,background .2s ease,box-shadow .2s ease}
+.lang button:hover{color:var(--green)}
+.lang button[aria-pressed=true]{background:var(--surface);color:var(--green);box-shadow:0 1px 3px rgba(16,35,31,.16);font-weight:700}
 
 .hero{padding-top:clamp(3.5rem,10vw,7rem);display:grid;gap:2.5rem 3.5rem;align-items:center}
 .hero .pulse{grid-column:1/-1}
